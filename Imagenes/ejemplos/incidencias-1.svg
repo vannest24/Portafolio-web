@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Segoe UI, Arial, sans-serif" fill="#fff">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#798df2"/><stop offset="1" stop-color="#b0e4f8"/></linearGradient></defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<rect x="58" y="36" width="844" height="468" rx="16" fill="#fbfcff"/>
+<path d="M74 36H886Q902 36 902 52V106H58V52Q58 36 74 36" fill="#202956"/>
+<g font-size="21" font-weight="600"><rect x="95" y="59" width="34" height="23" rx="3" fill="none" stroke="#98afff" stroke-width="3"/><path d="M103 88h18" stroke="#98afff" stroke-width="3"/>
+<text x="149" y="79">Soporte técnico</text><text x="508" y="78" fill="#cad3ff" font-size="17">Incidencias　　Equipos　　Historial</text></g>
+<circle cx="852" cy="71" r="17" fill="#8596ea"/>
+<g fill="#27305b"><text x="109" y="173" font-size="34" font-weight="700">Incidencias</text>
+<rect x="658" y="135" width="195" height="48" rx="9" fill="#495cca"/><text x="683" y="166" font-size="18" fill="white">+ Nueva incidencia</text>
+<g transform="translate(109 210)"><rect width="233" height="95" rx="10" fill="#ecedff"/><text x="19" y="34" font-size="18">Abiertas</text><text x="19" y="76" font-size="34" font-weight="700">12</text></g>
+<g transform="translate(364 210)"><rect width="233" height="95" rx="10" fill="#fff0de"/><text x="19" y="34" font-size="18">En proceso</text><text x="19" y="76" font-size="34" font-weight="700">8</text></g>
+<g transform="translate(619 210)"><rect width="233" height="95" rx="10" fill="#d6f9f2"/><text x="19" y="34" font-size="18">Resueltas</text><text x="19" y="76" font-size="34" font-weight="700">26</text></g>
+<g transform="translate(109 351)" font-size="19"><text>Folio</text><text x="156">Equipo</text><text x="362">Área</text><text x="573" fill="#5361bd">Estado</text><path d="M0 15H741" stroke="#e0e0eb"/></g>
+<g transform="translate(109 400)" font-size="19"><text>#1045</text><text x="156">Laptop Dell</text><text x="362">Producción</text><text x="573" fill="#5361bd">En proceso</text><path d="M0 15H741" stroke="#e0e0eb"/></g>
+<g transform="translate(109 449)" font-size="19"><text>#1044</text><text x="156">Monitor HP</text><text x="362">Oficinas</text><text x="573" fill="#5361bd">Resuelta</text><path d="M0 15H741" stroke="#e0e0eb"/></g></g>
+</svg>

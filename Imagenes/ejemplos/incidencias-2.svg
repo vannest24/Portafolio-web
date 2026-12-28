@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Segoe UI, Arial, sans-serif" fill="#fff">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#798df2"/><stop offset="1" stop-color="#b0e4f8"/></linearGradient></defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<rect x="58" y="36" width="844" height="468" rx="16" fill="#fbfcff"/>
+<path d="M74 36H886Q902 36 902 52V106H58V52Q58 36 74 36" fill="#202956"/>
+<g font-size="21" font-weight="600"><rect x="95" y="59" width="34" height="23" rx="3" fill="none" stroke="#98afff" stroke-width="3"/><path d="M103 88h18" stroke="#98afff" stroke-width="3"/>
+<text x="149" y="79">Soporte técnico</text><text x="508" y="78" fill="#cad3ff" font-size="17">Incidencias　　Equipos　　Historial</text></g>
+<circle cx="852" cy="71" r="17" fill="#8596ea"/>
+<g fill="#27305b"><text x="109" y="172" font-size="32" font-weight="700">Registrar incidencia</text>
+<g transform="translate(109 218)"><text font-size="18" font-weight="600">Equipo</text><rect y="13" width="360" height="46" rx="8" fill="#fff" stroke="#c6cce3" stroke-width="2"/><text x="16" y="44" font-size="19" fill="#616886">Laptop Dell</text></g>
+<g transform="translate(489 218)"><text font-size="18" font-weight="600">Prioridad</text><rect y="13" width="360" height="46" rx="8" fill="#fff" stroke="#c6cce3" stroke-width="2"/><text x="16" y="44" font-size="19" fill="#616886">Alta</text></g>
+<g transform="translate(109 313)"><text font-size="18" font-weight="600">Descripción del problema</text><rect y="13" width="740" height="72" rx="8" fill="#fff" stroke="#c6cce3" stroke-width="2"/><text x="16" y="44" font-size="19" fill="#616886">El equipo no enciende.</text></g>
+<rect x="635" y="424" width="214" height="48" rx="9" fill="#495cca"/><text x="655" y="455" font-size="19" fill="white">Guardar incidencia</text></g>
+</svg>
